@@ -1,4 +1,17 @@
 sky:
+  wechat:
+    appid: wx3910b10fd7db38d1
+    secret: f274884c2a56466016ebbcf009404e63
+    mchid: 1561414331
+    mchSerialNo: 4B3B3DC35414AD50B1B755BAF8DE9CC7CF407606
+    privateKeyFilePath: C:\software\apiclient_key.pem
+    apiV3Key: CZBK51236435wxpay435434323FFDuv3
+    notifyUrl: https://9ea0754.r19.cpolar.top/notify/paySuccess
+    refundNotifyUrl: https://9ea0754.r19.cpolar.top/notify/refundSuccess
+  redis:
+    host: localhost
+    port: 6379
+    database: 0
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
     host: localhost
@@ -7,9 +20,12 @@ sky:
     username: root
     password: 111111
 
+
   alioss:
     endpoint: oss-cn-shenzhen.aliyuncs.com
     access-key-id: LTAI5tHzX4fMjySKcCoCvYci
     access-key-secret: vPKhVa4Kux8jUP6fU4614CQ3FW0wiC
     bucket-name: cangqiongwaimaipbj
+
+
 
